@@ -1,14 +1,13 @@
 ### USER MS
-* [Document 1](https://github.com/KoKimSS/stockDiscussionMSA/wiki/LogIn(Out),-Sign-Up)
-
+* [LogIn(Out),Sing Up](https://github.com/KoKimSS/stockDiscussionMSA/wiki/LogIn(Out),-Sign-Up)
+* [Follow](https://github.com/KoKimSS/stockDiscussionMSA/wiki/Follow) 
 
 ### ACTIVITY MS
-* [Document 1](
+
 
 
 ### NEWSFEED MS
-* [Document 1](
+
 
 
 ### STOCK MS
-* [Document 1](
