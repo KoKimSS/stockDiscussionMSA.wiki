@@ -2,6 +2,8 @@
 
 ## ✔️ 로그인
 1. 로그인 시 Client는 EMAIL, PW 를 보낸다.
+***
+
 2. USER MS의 SpringSecurity Filter 에서 인증을 한다.
 3. 로그인 성공시 Response Header 에 JWT 토큰값을 보내준다.
 <br/>
