@@ -9,9 +9,9 @@
 # 📌 LogOut
 
 ## ✔️ 로그아웃
-- 로그아웃 시 Client는 Request Header 에 JWT 토큰값을 보낸다.
-- USER MS에서 사용자가 보낸 JWT 토큰을 Redis BlackList에 저장하게 된다.
-- GateWay에서 BlackList에 저장된 토큰으로 인증을 하려고 하면 인증을 해주지 않는다.
+> 로그아웃 시 Client는 Request Header 에 JWT 토큰값을 보낸다.
+> USER MS에서 사용자가 보낸 JWT 토큰을 Redis BlackList에 저장하게 된다.
+> GateWay에서 BlackList에 저장된 토큰으로 인증을 하려고 하면 인증을 해주지 않는다.
 
 <br/>
 
