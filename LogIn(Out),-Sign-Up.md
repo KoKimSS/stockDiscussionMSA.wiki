@@ -1,15 +1,15 @@
 # 📌 Login
 
 ## ✔️ 로그인
-- 로그인 시 사용자는 EMAIL, PW 를 보낸다.
-- USER MS의 SpringSecurity Filter 에서 인증을 한다.
-- 로그인 성공시 사용자에게 Header 에 JWT 토큰값을 보내준다.
+1. 로그인 시 Client는 EMAIL, PW 를 보낸다.
+2. USER MS의 SpringSecurity Filter 에서 인증을 한다.
+3. 로그인 성공시 Response Header 에 JWT 토큰값을 보내준다.
 <br/>
 
 # 📌 LogOut
 
 ## ✔️ 로그아웃
-- 로그아웃 시 사용자는 Header 에 JWT 토큰값을 보낸다.
+- 로그아웃 시 Client는 Request Header 에 JWT 토큰값을 보낸다.
 - USER MS에서 사용자가 보낸 JWT 토큰을 Redis BlackList에 저장하게 된다.
 - GateWay에서 BlackList에 저장된 토큰으로 인증을 하려고 하면 인증을 해주지 않는다.
 
